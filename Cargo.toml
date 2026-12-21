@@ -2,6 +2,14 @@
 name = "vetis-util"
 version = "0.1.0-dev.1"
 edition = "2024"
+authors = ["Rogerio Araújo <rogerio.araujo@gmail.com>"]
+repository = "https://github.com/vetis-server/vetis-util"
+description = "Very Tiny Server utilities"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["http", "hook", "server", "static-content"]
+publish = true
+rust-version = "1.90.0"
 
 [dependencies]
 compact_str = { version = "0.10.0", features = ["serde", "smallvec"] }
